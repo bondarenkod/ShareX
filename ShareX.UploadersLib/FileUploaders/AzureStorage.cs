@@ -53,7 +53,7 @@ namespace ShareX.UploadersLib.FileUploaders
 
     public sealed class AzureStorage : FileUploader
     {
-        private const string APIVersion = "2016-05-31";
+        private const string APIVersion = "2019-12-12";
 
         public string AzureStorageAccountName { get; private set; }
         public string AzureStorageAccountAccessKey { get; private set; }
